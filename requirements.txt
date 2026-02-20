@@ -1,0 +1,10 @@
+requests
+pandas==2.3.3
+numpy==2.3.4
+ipykernel==7.1.0
+matplotlib
+seaborn
+scipy
+scikit-learn
+openpyxl
+jupyter
